@@ -27,6 +27,7 @@ Bridging business needs and technical execution, from product discovery and stra
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 ### Frontend Engineering
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -73,6 +74,53 @@ Requirements Analysis · Product Design · Prototyping · Project Planning · Te
 - Java & Spring
 - Financial Technology
 
+
+## Currently Building
+
+### Solvo — From an Idea to the First Paying Customer
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/solvo-logo-dark.svg">
+  <img src="./assets/solvo-logo.svg" alt="Solvo" width="180">
+</picture>
+
+**Role:** Founder · Product Designer · Full-Stack Engineer (solo project)
+
+A web platform that guides first-time entrepreneurs step by step,
+from what they want to sell to their first paying customer, and then
+helps them retain clients and win the next ones.
+
+Instead of empty forms and dashboards, Solvo turns the commercial
+journey into a visible thread of five steps (what I sell, my target,
+my contacts, my conversations, first paying customer), with small,
+concrete actions that can each be done in a day. Every note says what
+it moved forward, so the entrepreneur builds a commercial memory of
+what actually works. Suggestions come from simple, testable rules,
+not AI.
+
+**Status:** Live at [solvoapp.tech](https://www.solvoapp.tech) ·
+4-week pilot with 10 entrepreneurs starting January 2027 in France,
+then Togo.
+
+**Engineering Highlights**
+- Modular monolith with Spring Modulith, designed to be split into
+  microservices; module boundaries verified by tests
+- Multi-tenant isolation: every business route is scoped to a
+  workspace and tested to return 404 to non-members
+- Versioned API contract (OpenAPI) checked in CI, errors as RFC 9457
+  problem details
+- Database-backed sessions (Spring Session JDBC), CSRF protection,
+  login rate limiting, Flyway-only schema changes
+- Integration tests against a real PostgreSQL with Testcontainers,
+  CI with GitHub Actions, Docker multi-stage builds, EU hosting
+- Product work: requirements traceability (need → requirement →
+  issue → PR), decision log, mobile-first design system
+
+**Tech Stack:** Java 25 · Spring Boot 4 · Spring Modulith ·
+Angular · Tailwind CSS · PostgreSQL · Flyway · Docker ·
+GitHub Actions · Heroku (EU)
+
+*Private repository — source code not publicly available.*
 
 ## Selected Professional Projects
 
