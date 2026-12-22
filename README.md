@@ -26,7 +26,7 @@ A web platform that guides first-time entrepreneurs through five steps, from wha
 
 ### Kauza — Professional Relationship Management
 
-**Product Manager & Full-Stack Developer** — SaaS for building and managing professional relationships: QR-based digital profiles, contact exchange, relationship scoring and an AI assistant. Deployed to production, about 100 users.
+**Co-founder · Product Manager & Full-Stack Developer** — SaaS for building and managing professional relationships: QR-based digital profiles, contact exchange, relationship scoring and an AI assistant. Deployed to production, about 100 users.
 
 **Stack:** Remix · TypeScript · FastAPI · Python · MongoDB · Vercel
 
